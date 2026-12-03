@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-02T10:47:43.790Z",
+  "generatedAt": "2026-12-03T13:20:11.869Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2213,
+  "pendingSeo": 2211,
   "channelCounts": {
-    "pending": 712,
-    "wiki": 17,
-    "online": 1484
+    "pending": 711,
+    "online": 1475,
+    "wiki": 25
   },
   "fastClassCounts": {
-    "pending:pending": 712,
-    "wiki:pending": 17,
-    "online:pending": 1484
+    "pending:pending": 711,
+    "online:pending": 1475,
+    "wiki:pending": 25
   },
   "strategicCounts": {
-    "pending:0": 710,
+    "pending:0": 709,
+    "online:1": 845,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 624,
-    "online:1": 853,
-    "wiki:1": 13,
+    "online:2": 623,
+    "wiki:1": 21,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1436
+      "count": 1427
     },
     {
       "id": "itch-newest-web",
-      "count": 1419
+      "count": 1410
     },
     {
       "id": "itch-new-feed",
-      "count": 1366
+      "count": 1357
     },
     {
       "id": "trends-rising-7d",
@@ -40,11 +40,11 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 610
+      "count": 611
     },
     {
       "id": "itch-popular",
-      "count": 610
+      "count": 611
     },
     {
       "id": "trends-rising-30d",
@@ -83,6 +83,10 @@
       "count": 43
     },
     {
+      "id": "steam-popular-new",
+      "count": 31
+    },
+    {
       "id": "newgrounds-latest",
       "count": 30
     },
@@ -99,10 +103,6 @@
       "count": 27
     },
     {
-      "id": "steam-popular-new",
-      "count": 23
-    },
-    {
       "id": "itch-featured-feed",
       "count": 22
     },
@@ -112,7 +112,7 @@
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -124,7 +124,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 3
+      "count": 2
     },
     {
       "id": "crazygames-new",
@@ -377,25 +377,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Lighthouse",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -1122,6 +1103,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Dig to the Core",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
