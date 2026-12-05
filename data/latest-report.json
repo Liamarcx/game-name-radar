@@ -1,29 +1,30 @@
 {
-  "scannedAt": "2026-12-05T00:10:57.371Z",
+  "scannedAt": "2026-12-05T07:37:47.595Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 221,
+  "totalAdded": 256,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 35
+      "added": 33
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 8
+      "added": 5
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 35
     },
     {
       "ok": true,
@@ -37,14 +38,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 0
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 45
+      "added": 44
     },
     {
       "ok": true,
@@ -58,14 +59,14 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 4
+      "added": 9
     },
     {
       "ok": true,
@@ -79,14 +80,14 @@
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 0
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 47
+      "added": 41
     },
     {
       "ok": false,
@@ -105,7 +106,7 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 10,
+      "total": 12,
       "added": 5
     },
     {
@@ -113,42 +114,42 @@
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
       "total": 13,
-      "added": 4
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 6,
-      "added": 4
+      "total": 11,
+      "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 20,
-      "added": 10
+      "total": 16,
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 10,
-      "added": 7
+      "total": 6,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 9,
-      "added": 2
+      "total": 10,
+      "added": 3
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
   "fastPassedCount": 379,
-  "fastWatchCount": 229,
+  "fastWatchCount": 232,
   "fastRejectedCount": 213,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
@@ -161,7 +162,7 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 697,
+  "seoPassedCount": 700,
   "trendEligibleCount": 305,
   "trendPendingCount": 305,
   "trendValidatedCount": 399,
@@ -171,9 +172,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 3,
-    "watch": 530,
+    "watch": 531,
     "reject": 0,
-    "pending": 2467,
+    "pending": 2466,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -193,7 +194,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-05T00:10:56.262Z",
+    "checkedAt": "2026-12-05T07:37:46.639Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -211,7 +212,7 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 476,
+    "evidence-fallback": 478,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -242,16 +243,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1901,
-    "wiki": 282,
-    "pending": 817
+    "online": 1899,
+    "wiki": 283,
+    "pending": 818
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 276
+    "weak": 277
   },
   "serperVerification": {
     "rushMode": true,
@@ -264,7 +265,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 86,
+    "queueSize": 84,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -274,33 +275,32 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-05T00:11:26.220Z"
+    "ranAt": "2026-12-05T07:38:15.179Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2179,
-    "eligibleCount": 3,
-    "queueSize": 3,
-    "verified": 3,
+    "pendingCount": 2176,
+    "eligibleCount": 2,
+    "queueSize": 2,
+    "verified": 2,
     "channelVerified": {
       "online": 0,
-      "wiki": 3,
+      "wiki": 2,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 0,
-      "watch": 3,
-      "weak": 0,
+      "watch": 1,
+      "weak": 1,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "DungeonBox",
-      "Horde of Distraction",
-      "Dirt Town"
+      "Lost Bitcoin",
+      "Horse Racing Manager"
     ],
-    "ranAt": "2026-12-05T00:11:26.908Z"
+    "ranAt": "2026-12-05T07:38:15.839Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -322,10 +322,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-05T00:11:27.947Z"
+    "ranAt": "2026-12-05T07:38:16.896Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-05T00:11:28.012Z",
+    "checkedAt": "2026-12-05T07:38:16.955Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -382,7 +382,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-05T00:11:28.123Z"
+    "updatedAt": "2026-12-05T07:38:17.045Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -436,15 +436,15 @@
     },
     "pendingByChannel": {
       "online": 358,
-      "wiki": 105
+      "wiki": 107
     },
     "pendingByTier": {
       "strong": 252,
-      "secondary": 164,
-      "strategic": 47
+      "secondary": 165,
+      "strategic": 48
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-05T00:11:28.653Z"
+    "ranAt": "2026-12-05T07:38:17.542Z"
   }
 }
