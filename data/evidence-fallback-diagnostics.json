@@ -1,38 +1,39 @@
 {
-  "generatedAt": "2026-12-06T03:55:11.102Z",
+  "generatedAt": "2026-12-06T13:23:42.791Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2174,
+  "pendingSeo": 2172,
   "channelCounts": {
     "pending": 724,
     "wiki": 7,
-    "online": 1443
+    "online": 1441
   },
   "fastClassCounts": {
     "pending:pending": 724,
     "wiki:pending": 7,
-    "online:pending": 1443
+    "online:pending": 1441
   },
   "strategicCounts": {
     "pending:0": 721,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 626,
-    "online:1": 810,
-    "wiki:1": 3,
+    "online:1": 808,
+    "wiki:2": 1,
+    "wiki:1": 2,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1394
+      "count": 1393
     },
     {
       "id": "itch-newest-web",
-      "count": 1377
+      "count": 1376
     },
     {
       "id": "itch-new-feed",
-      "count": 1323
+      "count": 1321
     },
     {
       "id": "trends-rising-7d",
@@ -40,15 +41,15 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 613
+      "count": 612
     },
     {
       "id": "itch-popular",
-      "count": 613
+      "count": 612
     },
     {
       "id": "trends-rising-30d",
-      "count": 468
+      "count": 469
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -64,7 +65,7 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 135
+      "count": 136
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -76,19 +77,19 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
-      "count": 31
+      "count": 30
     },
     {
       "id": "newgrounds-new",
-      "count": 31
+      "count": 30
     },
     {
       "id": "newgrounds-daily-top",
@@ -112,7 +113,7 @@
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 8
     },
     {
       "id": "steam-top-wishlist",
@@ -735,24 +736,6 @@
       ]
     },
     {
-      "name": "The Wormchelor: A Dating Show for Worms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 8,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
-      ]
-    },
-    {
       "name": "Ball Pit Blitz",
       "channel": "online",
       "fastClass": "pending",
@@ -1119,6 +1102,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Dig to the Core",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
