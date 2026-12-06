@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-06T13:23:42.791Z",
+  "generatedAt": "2026-12-06T21:29:46.388Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2172,
+  "pendingSeo": 2169,
   "channelCounts": {
     "pending": 724,
-    "wiki": 7,
-    "online": 1441
+    "wiki": 6,
+    "online": 1439
   },
   "fastClassCounts": {
     "pending:pending": 724,
-    "wiki:pending": 7,
-    "online:pending": 1441
+    "wiki:pending": 6,
+    "online:pending": 1439
   },
   "strategicCounts": {
     "pending:0": 721,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 626,
-    "online:1": 808,
+    "online:2": 625,
+    "online:1": 807,
     "wiki:2": 1,
-    "wiki:1": 2,
+    "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1393
+      "count": 1391
     },
     {
       "id": "itch-newest-web",
-      "count": 1376
+      "count": 1374
     },
     {
       "id": "itch-new-feed",
-      "count": 1321
+      "count": 1320
     },
     {
       "id": "trends-rising-7d",
@@ -109,11 +109,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 13
+      "count": 12
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -378,25 +378,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "The Evertree Must Live",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -733,6 +714,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "The Evertree Must Live",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
