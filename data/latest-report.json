@@ -1,30 +1,27 @@
 {
-  "scannedAt": "2026-12-08T02:57:13.396Z",
+  "scannedAt": "2026-12-08T14:17:07.415Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 272,
+  "totalAdded": 242,
   "sources": [
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
-      "total": 36,
-      "added": 36
+      "error": "远程站点返回 429"
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
-      "total": 36,
-      "added": 14
+      "error": "远程站点返回 429"
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "total": 36,
-      "added": 36
+      "error": "远程站点返回 429"
     },
     {
       "ok": true,
@@ -38,7 +35,7 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 2
+      "added": 30
     },
     {
       "ok": true,
@@ -52,14 +49,14 @@
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 50
     },
     {
       "ok": true,
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
@@ -73,21 +70,21 @@
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 8
+      "added": 18
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 0
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 48
+      "added": 47
     },
     {
       "ok": false,
@@ -100,13 +97,14 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 0
+      "added": 6
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 10,
+      "added": 4
     },
     {
       "ok": true,
@@ -116,39 +114,40 @@
       "added": 3
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 8,
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 15,
-      "added": 6
+      "total": 12,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 13,
-      "added": 4
+      "total": 10,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 12,
+      "total": 13,
       "added": 4
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 382,
+  "fastPassedCount": 384,
   "fastWatchCount": 220,
-  "fastRejectedCount": 231,
+  "fastRejectedCount": 232,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -160,9 +159,9 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 709,
-  "trendEligibleCount": 307,
-  "trendPendingCount": 307,
+  "seoPassedCount": 712,
+  "trendEligibleCount": 309,
+  "trendPendingCount": 309,
   "trendValidatedCount": 399,
   "risingCount": 3,
   "globalRisingCount": 0,
@@ -170,9 +169,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 3,
-    "watch": 523,
+    "watch": 531,
     "reject": 0,
-    "pending": 2474,
+    "pending": 2466,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -192,7 +191,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-08T02:57:12.609Z",
+    "checkedAt": "2026-12-08T14:17:06.380Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -210,7 +209,7 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 488,
+    "evidence-fallback": 497,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -241,8 +240,8 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1882,
-    "wiki": 293,
+    "online": 1879,
+    "wiki": 296,
     "pending": 825
   },
   "wikiPrelaunchModelVersion": 2,
@@ -250,7 +249,7 @@
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 287
+    "weak": 290
   },
   "serperVerification": {
     "rushMode": true,
@@ -263,7 +262,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 88,
+    "queueSize": 90,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -273,33 +272,39 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-08T02:57:40.121Z"
+    "ranAt": "2026-12-08T14:17:33.873Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2167,
-    "eligibleCount": 3,
-    "queueSize": 3,
-    "verified": 3,
+    "pendingCount": 2164,
+    "eligibleCount": 9,
+    "queueSize": 9,
+    "verified": 9,
     "channelVerified": {
-      "online": 2,
-      "wiki": 1,
+      "online": 0,
+      "wiki": 9,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 2,
-      "watch": 0,
+      "pass": 0,
+      "watch": 8,
       "weak": 1,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "hollow knight silksong",
-      "Loot Hole",
-      "Mik"
+      "Drunken Goddess Reflux",
+      "Blood of Rome",
+      "Guns of Eschaton",
+      "Fart Together",
+      "Steel Wolverines: Modern Armored Combat",
+      "Unharvest",
+      "TROLLHEIM: GNOMES",
+      "Muri: Wildwoods",
+      "Sushi On Wheels"
     ],
-    "ranAt": "2026-12-08T02:57:40.791Z"
+    "ranAt": "2026-12-08T14:17:34.733Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -321,10 +326,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-08T02:57:41.858Z"
+    "ranAt": "2026-12-08T14:17:36.089Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-08T02:57:41.910Z",
+    "checkedAt": "2026-12-08T14:17:36.172Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -381,7 +386,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-08T02:57:42.018Z"
+    "updatedAt": "2026-12-08T14:17:36.282Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -435,15 +440,15 @@
     },
     "pendingByChannel": {
       "online": 363,
-      "wiki": 80
+      "wiki": 88
     },
     "pendingByTier": {
       "strong": 257,
-      "secondary": 152,
+      "secondary": 160,
       "strategic": 34
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-08T02:57:42.543Z"
+    "ranAt": "2026-12-08T14:17:36.949Z"
   }
 }
