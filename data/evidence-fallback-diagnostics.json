@@ -1,42 +1,43 @@
 {
-  "generatedAt": "2026-12-07T13:11:17.715Z",
+  "generatedAt": "2026-12-08T02:57:40.372Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2168,
+  "pendingSeo": 2167,
   "channelCounts": {
     "pending": 726,
-    "wiki": 5,
-    "online": 1437
+    "wiki": 13,
+    "online": 1428
   },
   "fastClassCounts": {
     "pending:pending": 726,
-    "wiki:pending": 5,
-    "online:pending": 1437
+    "wiki:pending": 13,
+    "online:pending": 1428
   },
   "strategicCounts": {
     "pending:0": 724,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 626,
-    "online:1": 804,
-    "wiki:1": 1,
-    "pending:1": 2
+    "online:1": 795,
+    "wiki:1": 8,
+    "pending:1": 2,
+    "wiki:2": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1387
+      "count": 1378
     },
     {
       "id": "itch-newest-web",
-      "count": 1370
+      "count": 1361
     },
     {
       "id": "itch-new-feed",
-      "count": 1316
+      "count": 1307
     },
     {
       "id": "trends-rising-7d",
-      "count": 634
+      "count": 635
     },
     {
       "id": "itch-new-popular-web",
@@ -48,15 +49,15 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 470
+      "count": 472
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 304
+      "count": 305
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 249
+      "count": 251
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -76,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -108,11 +109,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 11
+      "count": 19
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -128,7 +129,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
