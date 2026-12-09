@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-09T00:46:11.065Z",
+  "generatedAt": "2026-12-09T12:01:07.829Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2155,
+  "pendingSeo": 2152,
   "channelCounts": {
     "pending": 726,
     "wiki": 14,
-    "online": 1415
+    "online": 1412
   },
   "fastClassCounts": {
     "pending:pending": 726,
     "wiki:pending": 14,
-    "online:pending": 1415
+    "online:pending": 1412
   },
   "strategicCounts": {
     "pending:0": 724,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 627,
+    "online:2": 628,
+    "online:1": 777,
     "wiki:1": 10,
-    "online:1": 781,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1365
+      "count": 1363
     },
     {
       "id": "itch-newest-web",
-      "count": 1348
+      "count": 1346
     },
     {
       "id": "itch-new-feed",
-      "count": 1294
+      "count": 1292
     },
     {
       "id": "trends-rising-7d",
-      "count": 635
+      "count": 634
     },
     {
       "id": "itch-new-popular-web",
-      "count": 613
+      "count": 615
     },
     {
       "id": "itch-popular",
-      "count": 613
+      "count": 615
     },
     {
       "id": "trends-rising-30d",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 125
+      "count": 124
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -76,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 44
+      "count": 43
     },
     {
       "id": "steam-new",
-      "count": 44
+      "count": 43
     },
     {
       "id": "newgrounds-latest",
@@ -108,23 +108,23 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 19
+      "count": 20
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
       "count": 5
     },
     {
-      "id": "lagged-new",
+      "id": "poki-new",
       "count": 4
     },
     {
-      "id": "poki-new",
-      "count": 4
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -377,6 +377,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Snowed In",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -713,6 +732,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Somewhere Small",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1082,44 +1120,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Kitty Timber Gunner",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Dig to the Core",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
