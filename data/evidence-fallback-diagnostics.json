@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-09T12:01:07.829Z",
+  "generatedAt": "2026-12-10T02:57:22.431Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2152,
+  "pendingSeo": 2150,
   "channelCounts": {
-    "pending": 726,
-    "wiki": 14,
-    "online": 1412
+    "pending": 729,
+    "wiki": 17,
+    "online": 1404
   },
   "fastClassCounts": {
-    "pending:pending": 726,
-    "wiki:pending": 14,
-    "online:pending": 1412
+    "pending:pending": 729,
+    "wiki:pending": 17,
+    "online:pending": 1404
   },
   "strategicCounts": {
-    "pending:0": 724,
+    "pending:0": 727,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 628,
-    "online:1": 777,
-    "wiki:1": 10,
+    "online:1": 769,
+    "wiki:1": 13,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1363
+      "count": 1355
     },
     {
       "id": "itch-newest-web",
-      "count": 1346
+      "count": 1338
     },
     {
       "id": "itch-new-feed",
-      "count": 1292
+      "count": 1284
     },
     {
       "id": "trends-rising-7d",
-      "count": 634
+      "count": 637
     },
     {
       "id": "itch-new-popular-web",
@@ -48,19 +48,19 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 475
+      "count": 477
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 306
+      "count": 307
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 253
+      "count": 254
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 228
+      "count": 230
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 124
+      "count": 125
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 102
+      "count": 103
     },
     {
       "id": "steam-latest-indie",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 20
+      "count": 23
     },
     {
       "id": "y8-new",
