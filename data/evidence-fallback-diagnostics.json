@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-10T18:01:20.452Z",
+  "generatedAt": "2026-12-11T09:11:49.123Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2146,
+  "pendingSeo": 2140,
   "channelCounts": {
-    "pending": 729,
-    "wiki": 19,
-    "online": 1398
+    "pending": 754,
+    "wiki": 21,
+    "online": 1365
   },
   "fastClassCounts": {
-    "pending:pending": 729,
-    "wiki:pending": 19,
-    "online:pending": 1398
+    "pending:pending": 754,
+    "wiki:pending": 21,
+    "online:pending": 1365
   },
   "strategicCounts": {
-    "pending:0": 727,
+    "pending:0": 752,
     "wiki:0": 4,
-    "online:3": 7,
-    "online:2": 628,
-    "online:1": 763,
-    "wiki:1": 15,
+    "online:3": 8,
+    "online:2": 627,
+    "online:1": 730,
+    "wiki:1": 17,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1349
+      "count": 1316
     },
     {
       "id": "itch-newest-web",
-      "count": 1332
+      "count": 1299
     },
     {
       "id": "itch-new-feed",
-      "count": 1278
+      "count": 1245
     },
     {
       "id": "trends-rising-7d",
-      "count": 637
+      "count": 660
     },
     {
       "id": "itch-new-popular-web",
@@ -48,23 +48,23 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 477
+      "count": 487
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 307
+      "count": 322
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 254
+      "count": 256
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 230
+      "count": 240
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 136
+      "count": 144
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -91,6 +91,10 @@
       "count": 30
     },
     {
+      "id": "steam-popular-new",
+      "count": 27
+    },
+    {
       "id": "newgrounds-daily-top",
       "count": 27
     },
@@ -99,16 +103,12 @@
       "count": 27
     },
     {
-      "id": "steam-popular-new",
-      "count": 25
-    },
-    {
       "id": "itch-featured-feed",
-      "count": 23
+      "count": 24
     },
     {
       "id": "itch-featured",
-      "count": 23
+      "count": 24
     },
     {
       "id": "y8-new",
@@ -132,6 +132,27 @@
     }
   ],
   "samples": [
+    {
+      "name": "Midas Crutch",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 3,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
+      ]
+    },
     {
       "name": "Sploob",
       "channel": "online",
@@ -275,6 +296,27 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "orbital",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "trends-rising-30d-indie-game",
+        "trends-rising-30d"
       ]
     },
     {
@@ -1083,43 +1125,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 12,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Sleigh the Spire 🎄🎁",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-featured-feed",
-        "itch-featured",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "brainfrog",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
