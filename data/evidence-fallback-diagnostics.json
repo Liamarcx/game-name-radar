@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-12T02:25:52.409Z",
+  "generatedAt": "2026-12-12T17:20:48.009Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2134,
+  "pendingSeo": 2127,
   "channelCounts": {
-    "pending": 768,
-    "wiki": 20,
-    "online": 1346
+    "pending": 771,
+    "wiki": 13,
+    "online": 1343
   },
   "fastClassCounts": {
-    "pending:pending": 768,
-    "wiki:pending": 20,
-    "online:pending": 1346
+    "pending:pending": 771,
+    "wiki:pending": 13,
+    "online:pending": 1343
   },
   "strategicCounts": {
-    "pending:0": 766,
+    "pending:0": 769,
     "wiki:0": 4,
     "online:3": 8,
-    "online:2": 628,
-    "online:1": 710,
-    "wiki:1": 16,
+    "online:2": 629,
+    "online:1": 706,
+    "wiki:1": 9,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1297
+      "count": 1294
     },
     {
       "id": "itch-newest-web",
-      "count": 1280
+      "count": 1277
     },
     {
       "id": "itch-new-feed",
-      "count": 1226
+      "count": 1223
     },
     {
       "id": "trends-rising-7d",
-      "count": 673
+      "count": 677
     },
     {
       "id": "itch-new-popular-web",
-      "count": 616
+      "count": 617
     },
     {
       "id": "itch-popular",
-      "count": 616
+      "count": 617
     },
     {
       "id": "trends-rising-30d",
-      "count": 491
+      "count": 492
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -60,11 +60,11 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 248
+      "count": 253
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 147
+      "count": 148
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -99,16 +99,16 @@
       "count": 27
     },
     {
-      "id": "steam-popular-new",
-      "count": 26
-    },
-    {
       "id": "itch-featured-feed",
       "count": 24
     },
     {
       "id": "itch-featured",
       "count": 24
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 19
     },
     {
       "id": "y8-new",
@@ -419,6 +419,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "SHELTER NO.7 - 地下シェルターサバイバル",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1099,25 +1118,6 @@
     },
     {
       "name": "One Like = One Prayer",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Guilty Pleasure",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
