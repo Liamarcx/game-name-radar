@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-12T17:20:48.009Z",
+  "generatedAt": "2026-12-13T07:04:44.109Z",
   "totalCandidates": 3000,
   "pendingSeo": 2127,
   "channelCounts": {
-    "pending": 771,
-    "wiki": 13,
-    "online": 1343
+    "online": 1341,
+    "pending": 775,
+    "wiki": 11
   },
   "fastClassCounts": {
-    "pending:pending": 771,
-    "wiki:pending": 13,
-    "online:pending": 1343
+    "online:pending": 1341,
+    "pending:pending": 775,
+    "wiki:pending": 11
   },
   "strategicCounts": {
-    "pending:0": 769,
+    "online:1": 704,
+    "pending:0": 773,
     "wiki:0": 4,
     "online:3": 8,
     "online:2": 629,
-    "online:1": 706,
-    "wiki:1": 9,
+    "wiki:1": 7,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1294
+      "count": 1291
     },
     {
       "id": "itch-newest-web",
-      "count": 1277
+      "count": 1274
     },
     {
       "id": "itch-new-feed",
-      "count": 1223
+      "count": 1220
     },
     {
       "id": "trends-rising-7d",
-      "count": 677
+      "count": 682
     },
     {
       "id": "itch-new-popular-web",
-      "count": 617
+      "count": 618
     },
     {
       "id": "itch-popular",
-      "count": 617
+      "count": 618
     },
     {
       "id": "trends-rising-30d",
-      "count": 492
+      "count": 495
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,23 +56,23 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 259
+      "count": 260
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 253
+      "count": 257
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 148
+      "count": 150
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 125
+      "count": 127
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 103
+      "count": 104
     },
     {
       "id": "steam-latest-indie",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 19
+      "count": 17
     },
     {
       "id": "y8-new",
