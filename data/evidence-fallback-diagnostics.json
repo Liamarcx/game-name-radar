@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-13T22:49:12.053Z",
+  "generatedAt": "2026-12-14T10:42:48.258Z",
   "totalCandidates": 3000,
   "pendingSeo": 2121,
   "channelCounts": {
-    "pending": 775,
+    "pending": 776,
     "wiki": 8,
-    "online": 1338
+    "online": 1337
   },
   "fastClassCounts": {
-    "pending:pending": 775,
+    "pending:pending": 776,
     "wiki:pending": 8,
-    "online:pending": 1338
+    "online:pending": 1337
   },
   "strategicCounts": {
-    "pending:0": 773,
+    "pending:0": 774,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 629,
-    "online:1": 701,
+    "online:1": 700,
     "wiki:1": 3,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1289
+      "count": 1288
     },
     {
       "id": "itch-newest-web",
-      "count": 1272
+      "count": 1271
     },
     {
       "id": "itch-new-feed",
-      "count": 1218
+      "count": 1217
     },
     {
       "id": "trends-rising-7d",
-      "count": 684
+      "count": 685
     },
     {
       "id": "itch-new-popular-web",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 328
+      "count": 329
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -401,27 +401,6 @@
       ]
     },
     {
-      "name": "HordeFall",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 18,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 7,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
       "name": "SHELTER NO.7 - 地下シェルターサバイバル",
       "channel": "online",
       "fastClass": "pending",
@@ -430,25 +409,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Escape Game Oasis Demo",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -754,6 +714,27 @@
       ]
     },
     {
+      "name": "HordeFall",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
       "name": "Cycle of the First Dawn",
       "channel": "online",
       "fastClass": "pending",
@@ -793,6 +774,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Escape Game Oasis Demo",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
