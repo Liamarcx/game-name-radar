@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-14T10:42:48.258Z",
+  "generatedAt": "2026-12-15T07:57:41.816Z",
   "totalCandidates": 3000,
   "pendingSeo": 2121,
   "channelCounts": {
-    "pending": 776,
-    "wiki": 8,
-    "online": 1337
+    "pending": 780,
+    "wiki": 11,
+    "online": 1330
   },
   "fastClassCounts": {
-    "pending:pending": 776,
-    "wiki:pending": 8,
-    "online:pending": 1337
+    "pending:pending": 780,
+    "wiki:pending": 11,
+    "online:pending": 1330
   },
   "strategicCounts": {
-    "pending:0": 774,
+    "pending:0": 776,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 629,
-    "online:1": 700,
-    "wiki:1": 3,
-    "pending:1": 2
+    "online:2": 630,
+    "online:1": 692,
+    "wiki:1": 6,
+    "pending:1": 4
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1288
+      "count": 1280
     },
     {
       "id": "itch-newest-web",
-      "count": 1271
+      "count": 1263
     },
     {
       "id": "itch-new-feed",
-      "count": 1217
+      "count": 1209
     },
     {
       "id": "trends-rising-7d",
-      "count": 685
+      "count": 687
     },
     {
       "id": "itch-new-popular-web",
@@ -48,19 +48,19 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 496
+      "count": 497
     },
     {
       "id": "trends-rising-7d-horror-game",
       "count": 329
     },
     {
-      "id": "trends-rising-30d-horror-game",
-      "count": 260
+      "id": "trends-rising-7d-indie-game",
+      "count": 261
     },
     {
-      "id": "trends-rising-7d-indie-game",
-      "count": 259
+      "id": "trends-rising-30d-horror-game",
+      "count": 261
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -100,31 +100,31 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 24
+      "count": 26
     },
     {
       "id": "itch-featured",
-      "count": 24
+      "count": 26
     },
     {
       "id": "steam-popular-new",
-      "count": 13
+      "count": 16
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 8
     },
     {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "poki-new",
+      "id": "lagged-new",
       "count": 4
     },
     {
-      "id": "lagged-new",
-      "count": 3
+      "id": "poki-new",
+      "count": 4
     },
     {
       "id": "crazygames-new",
@@ -398,25 +398,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "SHELTER NO.7 - 地下シェルターサバイバル",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -774,6 +755,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "SHELTER NO.7 - 地下シェルターサバイバル",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
