@@ -1,54 +1,55 @@
 {
-  "generatedAt": "2026-12-15T07:57:41.816Z",
+  "generatedAt": "2026-12-16T03:42:18.427Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2121,
+  "pendingSeo": 2119,
   "channelCounts": {
-    "pending": 780,
-    "wiki": 11,
-    "online": 1330
+    "pending": 785,
+    "wiki": 14,
+    "online": 1320
   },
   "fastClassCounts": {
-    "pending:pending": 780,
-    "wiki:pending": 11,
-    "online:pending": 1330
+    "pending:pending": 785,
+    "wiki:pending": 14,
+    "online:pending": 1320
   },
   "strategicCounts": {
-    "pending:0": 776,
+    "pending:0": 781,
     "wiki:0": 5,
+    "wiki:1": 8,
     "online:3": 8,
     "online:2": 630,
-    "online:1": 692,
-    "wiki:1": 6,
+    "online:1": 682,
+    "wiki:2": 1,
     "pending:1": 4
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1280
+      "count": 1270
     },
     {
       "id": "itch-newest-web",
-      "count": 1263
+      "count": 1253
     },
     {
       "id": "itch-new-feed",
-      "count": 1209
+      "count": 1199
     },
     {
       "id": "trends-rising-7d",
-      "count": 687
+      "count": 692
     },
     {
       "id": "itch-new-popular-web",
-      "count": 617
+      "count": 618
     },
     {
       "id": "itch-popular",
-      "count": 617
+      "count": 618
     },
     {
       "id": "trends-rising-30d",
-      "count": 497
+      "count": 499
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,7 +57,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 261
+      "count": 263
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -68,27 +69,27 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 127
+      "count": 130
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 104
+      "count": 106
     },
     {
       "id": "steam-latest-indie",
-      "count": 45
+      "count": 48
     },
     {
       "id": "steam-new",
-      "count": 45
+      "count": 48
     },
     {
       "id": "newgrounds-latest",
-      "count": 30
+      "count": 31
     },
     {
       "id": "newgrounds-new",
-      "count": 30
+      "count": 31
     },
     {
       "id": "newgrounds-daily-top",
@@ -108,23 +109,23 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 16
+      "count": 18
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "lagged-new",
+      "id": "poki-new",
       "count": 4
     },
     {
-      "id": "poki-new",
-      "count": 4
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -398,6 +399,27 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Snowed In",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 18,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
       ]
     },
     {
@@ -804,25 +826,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Snowed In",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
