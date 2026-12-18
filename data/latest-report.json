@@ -1,29 +1,29 @@
 {
-  "scannedAt": "2026-12-17T23:52:38.114Z",
+  "scannedAt": "2026-12-18T05:12:56.599Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 197,
+  "totalAdded": 213,
   "sources": [
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 36
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 6
+      "added": 3
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "total": 36,
-      "added": 36
+      "error": "远程站点返回 429"
     },
     {
       "ok": true,
@@ -37,14 +37,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 0
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 50
+      "added": 31
     },
     {
       "ok": true,
@@ -58,14 +58,14 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 1
+      "added": 4
     },
     {
       "ok": true,
@@ -79,14 +79,14 @@
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 0
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 37
+      "added": 46
     },
     {
       "ok": false,
@@ -105,43 +105,43 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 11,
+      "total": 10,
       "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 15,
-      "added": 1
+      "total": 13,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
       "total": 16,
-      "added": 6
+      "added": 9
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
       "total": 20,
-      "added": 1
+      "added": 9
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 7,
+      "total": 11,
       "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 9,
-      "added": 2
+      "total": 11,
+      "added": 5
     }
   ],
   "seoVerified": 0,
@@ -149,7 +149,7 @@
   "fastModelVersion": 3,
   "fastPassedCount": 396,
   "fastWatchCount": 222,
-  "fastRejectedCount": 280,
+  "fastRejectedCount": 281,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -161,7 +161,7 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 774,
+  "seoPassedCount": 775,
   "trendEligibleCount": 319,
   "trendPendingCount": 319,
   "trendValidatedCount": 399,
@@ -171,9 +171,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 3,
-    "watch": 534,
+    "watch": 533,
     "reject": 0,
-    "pending": 2463,
+    "pending": 2464,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -193,7 +193,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-17T23:52:37.326Z",
+    "checkedAt": "2026-12-18T05:12:55.655Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -230,7 +230,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -264,7 +264,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 82,
+    "queueSize": 81,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -274,31 +274,29 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-17T23:53:02.093Z"
+    "ranAt": "2026-12-18T05:13:22.653Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2102,
-    "eligibleCount": 1,
-    "queueSize": 1,
-    "verified": 1,
+    "pendingCount": 2101,
+    "eligibleCount": 0,
+    "queueSize": 0,
+    "verified": 0,
     "channelVerified": {
       "online": 0,
-      "wiki": 1,
+      "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 0,
-      "watch": 1,
+      "watch": 0,
       "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [
-      "Did You See That?"
-    ],
-    "ranAt": "2026-12-17T23:53:02.760Z"
+    "verifiedNames": [],
+    "ranAt": "2026-12-18T05:13:23.487Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -320,10 +318,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-17T23:53:03.794Z"
+    "ranAt": "2026-12-18T05:13:24.712Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-17T23:53:03.851Z",
+    "checkedAt": "2026-12-18T05:13:24.825Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -375,12 +373,12 @@
     "configuredSlots": 0,
     "month": "2026-12",
     "monthUsed": 0,
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "dayUsed": 0,
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-17T23:53:03.950Z"
+    "updatedAt": "2026-12-18T05:13:24.926Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -438,11 +436,11 @@
     },
     "pendingByTier": {
       "strong": 267,
-      "secondary": 157,
-      "strategic": 44
+      "secondary": 156,
+      "strategic": 45
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-17T23:53:04.486Z"
+    "ranAt": "2026-12-18T05:13:25.496Z"
   }
 }
