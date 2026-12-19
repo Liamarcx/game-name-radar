@@ -1,16 +1,16 @@
 {
-  "scannedAt": "2026-12-19T11:00:08.182Z",
+  "scannedAt": "2026-12-19T15:52:45.693Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 256,
+  "totalAdded": 230,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 33
+      "added": 34
     },
     {
       "ok": false,
@@ -19,11 +19,10 @@
       "error": "远程站点返回 429"
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "total": 36,
-      "added": 34
+      "error": "远程站点返回 429"
     },
     {
       "ok": false,
@@ -36,14 +35,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 4
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 47
+      "added": 46
     },
     {
       "ok": true,
@@ -64,14 +63,14 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 11
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 19
+      "added": 0
     },
     {
       "ok": true,
@@ -85,7 +84,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 37
+      "added": 43
     },
     {
       "ok": false,
@@ -98,55 +97,55 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 0
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
       "total": 8,
-      "added": 2
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 12,
-      "added": 2
+      "total": 16,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 6,
-      "added": 4
+      "total": 14,
+      "added": 9
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 20,
-      "added": 11
+      "total": 18,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 7,
-      "added": 2
+      "total": 9,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 7,
-      "added": 1
+      "total": 19,
+      "added": 12
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 397,
+  "fastPassedCount": 398,
   "fastWatchCount": 222,
   "fastRejectedCount": 283,
   "youtubeEnabled": false,
@@ -160,9 +159,9 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 778,
-  "trendEligibleCount": 320,
-  "trendPendingCount": 320,
+  "seoPassedCount": 779,
+  "trendEligibleCount": 321,
+  "trendPendingCount": 321,
   "trendValidatedCount": 399,
   "risingCount": 3,
   "globalRisingCount": 0,
@@ -170,9 +169,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 3,
-    "watch": 535,
+    "watch": 536,
     "reject": 0,
-    "pending": 2462,
+    "pending": 2461,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -192,7 +191,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-19T11:00:07.231Z",
+    "checkedAt": "2026-12-19T15:52:44.869Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -210,7 +209,7 @@
   },
   "seoProvider": "duckduckgo-html",
   "seoProviderCounts": {
-    "evidence-fallback": 555,
+    "evidence-fallback": 556,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -241,9 +240,9 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1759,
+    "online": 1758,
     "wiki": 345,
-    "pending": 896
+    "pending": 897
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
@@ -273,12 +272,12 @@
     "errors": 0,
     "quotaStopped": false,
     "verifiedNames": [],
-    "ranAt": "2026-12-19T11:00:33.439Z"
+    "ranAt": "2026-12-19T15:53:11.783Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2098,
+    "pendingCount": 2097,
     "eligibleCount": 1,
     "queueSize": 1,
     "verified": 1,
@@ -295,9 +294,9 @@
       "pending": 0
     },
     "verifiedNames": [
-      "Hidden Objects : The Holiday Heist"
+      "CIRCUIT BREAKER"
     ],
-    "ranAt": "2026-12-19T11:00:34.109Z"
+    "ranAt": "2026-12-19T15:53:12.498Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -319,10 +318,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-19T11:00:35.137Z"
+    "ranAt": "2026-12-19T15:53:13.668Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-19T11:00:35.203Z",
+    "checkedAt": "2026-12-19T15:53:14.050Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -379,7 +378,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-19T11:00:35.300Z"
+    "updatedAt": "2026-12-19T15:53:14.328Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -432,16 +431,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 373,
-      "wiki": 94
+      "online": 374,
+      "wiki": 92
     },
     "pendingByTier": {
-      "strong": 269,
+      "strong": 270,
       "secondary": 156,
-      "strategic": 42
+      "strategic": 40
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-19T11:00:35.916Z"
+    "ranAt": "2026-12-19T15:53:14.838Z"
   }
 }
