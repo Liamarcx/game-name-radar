@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:49:42.020Z",
+  "generatedAt": "2026-12-20T22:20:17.002Z",
   "totalCandidates": 3000,
   "pendingSeo": 2095,
   "channelCounts": {
@@ -24,7 +24,7 @@
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1234
+      "count": 1235
     },
     {
       "id": "itch-newest-web",
@@ -32,7 +32,7 @@
     },
     {
       "id": "itch-new-feed",
-      "count": 1163
+      "count": 1164
     },
     {
       "id": "trends-rising-7d",
