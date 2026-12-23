@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-23T01:20:37.983Z",
+  "generatedAt": "2026-12-23T07:50:54.852Z",
   "totalCandidates": 3000,
   "pendingSeo": 2094,
   "channelCounts": {
-    "pending": 821,
+    "pending": 822,
     "wiki": 6,
-    "online": 1267
+    "online": 1266
   },
   "fastClassCounts": {
-    "pending:pending": 821,
+    "pending:pending": 822,
     "wiki:pending": 6,
-    "online:pending": 1267
+    "online:pending": 1266
   },
   "strategicCounts": {
-    "pending:0": 818,
+    "pending:0": 819,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 631,
-    "online:1": 628,
+    "online:2": 632,
+    "online:1": 626,
     "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1220
+      "count": 1219
     },
     {
       "id": "itch-newest-web",
-      "count": 1201
+      "count": 1200
     },
     {
       "id": "itch-new-feed",
-      "count": 1150
+      "count": 1149
     },
     {
       "id": "trends-rising-7d",
-      "count": 728
+      "count": 729
     },
     {
       "id": "itch-new-popular-web",
-      "count": 619
+      "count": 620
     },
     {
       "id": "itch-popular",
-      "count": 619
+      "count": 620
     },
     {
       "id": "trends-rising-30d",
-      "count": 514
+      "count": 515
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 138
+      "count": 139
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 111
+      "count": 112
     },
     {
       "id": "steam-latest-indie",
@@ -398,6 +398,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Undersong",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1117,25 +1136,6 @@
         "itch-popular",
         "itch-featured-feed",
         "itch-featured"
-      ]
-    },
-    {
-      "name": "Incremental Fortress",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     }
   ]
