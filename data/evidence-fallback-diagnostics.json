@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:50:54.852Z",
+  "generatedAt": "2026-12-23T15:46:08.009Z",
   "totalCandidates": 3000,
   "pendingSeo": 2094,
   "channelCounts": {
@@ -16,23 +16,23 @@
     "pending:0": 819,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 632,
-    "online:1": 626,
+    "online:2": 634,
+    "online:1": 624,
     "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1219
+      "count": 1218
     },
     {
       "id": "itch-newest-web",
-      "count": 1200
+      "count": 1199
     },
     {
       "id": "itch-new-feed",
-      "count": 1149
+      "count": 1148
     },
     {
       "id": "trends-rising-7d",
@@ -40,15 +40,15 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 620
+      "count": 621
     },
     {
       "id": "itch-popular",
-      "count": 620
+      "count": 621
     },
     {
       "id": "trends-rising-30d",
-      "count": 515
+      "count": 516
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -64,7 +64,7 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 154
+      "count": 155
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -112,19 +112,19 @@
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 8
     },
     {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "poki-new",
+      "id": "lagged-new",
       "count": 4
     },
     {
-      "id": "lagged-new",
-      "count": 3
+      "id": "poki-new",
+      "count": 4
     },
     {
       "id": "crazygames-new",
@@ -398,6 +398,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Rolling Start",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1118,24 +1137,6 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "[FULL] DECOGEAR DIMENSIONS",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
       ]
     }
   ]
