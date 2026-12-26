@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-26T00:35:06.215Z",
+  "generatedAt": "2026-12-26T06:39:39.509Z",
   "totalCandidates": 3000,
   "pendingSeo": 2090,
   "channelCounts": {
-    "pending": 843,
+    "pending": 844,
     "wiki": 6,
-    "online": 1241
+    "online": 1240
   },
   "fastClassCounts": {
-    "pending:pending": 843,
+    "pending:pending": 844,
     "wiki:pending": 6,
-    "online:pending": 1241
+    "online:pending": 1240
   },
   "strategicCounts": {
-    "pending:0": 841,
+    "pending:0": 842,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 633,
-    "online:1": 600,
+    "online:1": 599,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1194
+      "count": 1193
     },
     {
       "id": "itch-newest-web",
-      "count": 1175
+      "count": 1174
     },
     {
       "id": "itch-new-feed",
-      "count": 1124
+      "count": 1123
     },
     {
       "id": "trends-rising-7d",
-      "count": 751
+      "count": 752
     },
     {
       "id": "itch-new-popular-web",
@@ -48,19 +48,19 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 527
+      "count": 529
     },
     {
       "id": "trends-rising-7d-horror-game",
       "count": 361
     },
     {
-      "id": "trends-rising-7d-indie-game",
+      "id": "trends-rising-30d-horror-game",
       "count": 277
     },
     {
-      "id": "trends-rising-30d-horror-game",
-      "count": 276
+      "id": "trends-rising-7d-indie-game",
+      "count": 277
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 144
+      "count": 145
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 114
+      "count": 115
     },
     {
       "id": "steam-latest-indie",
@@ -398,25 +398,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Rolling Start",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -795,6 +776,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Rolling Start",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
