@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-27T01:54:55.454Z",
+  "generatedAt": "2026-12-27T08:45:19.763Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2088,
+  "pendingSeo": 2087,
   "channelCounts": {
     "pending": 847,
     "wiki": 6,
-    "online": 1235
+    "online": 1234
   },
   "fastClassCounts": {
     "pending:pending": 847,
     "wiki:pending": 6,
-    "online:pending": 1235
+    "online:pending": 1234
   },
   "strategicCounts": {
     "pending:0": 845,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 634,
-    "online:1": 593,
+    "online:1": 592,
     "wiki:1": 1,
     "pending:1": 2
   },
@@ -40,15 +40,15 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 621
+      "count": 622
     },
     {
       "id": "itch-popular",
-      "count": 621
+      "count": 622
     },
     {
       "id": "trends-rising-30d",
-      "count": 529
+      "count": 530
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 115
+      "count": 116
     },
     {
       "id": "steam-latest-indie",
@@ -112,19 +112,19 @@
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "lagged-new",
+      "id": "poki-new",
       "count": 4
     },
     {
-      "id": "poki-new",
-      "count": 4
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -398,6 +398,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Clean the Impossible",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1103,25 +1122,6 @@
     },
     {
       "name": "Jensen Huang - I'll Be Back!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Choo Choo Kingdom",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
