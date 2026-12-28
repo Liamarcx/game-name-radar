@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-28T12:27:30.044Z",
+  "generatedAt": "2026-12-28T22:59:28.774Z",
   "totalCandidates": 3000,
   "pendingSeo": 2085,
   "channelCounts": {
-    "pending": 852,
+    "pending": 853,
     "wiki": 6,
-    "online": 1227
+    "online": 1226
   },
   "fastClassCounts": {
-    "pending:pending": 852,
+    "pending:pending": 853,
     "wiki:pending": 6,
-    "online:pending": 1227
+    "online:pending": 1226
   },
   "strategicCounts": {
-    "pending:0": 850,
+    "pending:0": 851,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 634,
-    "online:1": 585,
+    "online:2": 635,
+    "online:1": 583,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1181
+      "count": 1180
     },
     {
       "id": "itch-newest-web",
-      "count": 1161
+      "count": 1160
     },
     {
       "id": "itch-new-feed",
-      "count": 1111
+      "count": 1110
     },
     {
       "id": "trends-rising-7d",
-      "count": 760
+      "count": 761
     },
     {
       "id": "itch-new-popular-web",
@@ -48,7 +48,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 533
+      "count": 534
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 152
+      "count": 153
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 118
+      "count": 119
     },
     {
       "id": "steam-latest-indie",
@@ -119,12 +119,12 @@
       "count": 6
     },
     {
-      "id": "poki-new",
+      "id": "lagged-new",
       "count": 4
     },
     {
-      "id": "lagged-new",
-      "count": 3
+      "id": "poki-new",
+      "count": 4
     },
     {
       "id": "crazygames-new",
@@ -296,6 +296,24 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Apex RUSH",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "lagged-new"
       ]
     },
     {
@@ -1110,25 +1128,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Jensen Huang - I'll Be Back!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
