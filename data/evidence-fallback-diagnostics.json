@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-28T22:59:28.774Z",
+  "generatedAt": "2026-12-29T04:38:34.956Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2085,
+  "pendingSeo": 2084,
   "channelCounts": {
-    "pending": 853,
+    "pending": 857,
     "wiki": 6,
-    "online": 1226
+    "online": 1221
   },
   "fastClassCounts": {
-    "pending:pending": 853,
+    "pending:pending": 857,
     "wiki:pending": 6,
-    "online:pending": 1226
+    "online:pending": 1221
   },
   "strategicCounts": {
-    "pending:0": 851,
+    "pending:0": 855,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 635,
-    "online:1": 583,
+    "online:2": 634,
+    "online:1": 579,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1180
+      "count": 1175
     },
     {
       "id": "itch-newest-web",
-      "count": 1160
+      "count": 1155
     },
     {
       "id": "itch-new-feed",
-      "count": 1110
+      "count": 1105
     },
     {
       "id": "trends-rising-7d",
-      "count": 761
+      "count": 765
     },
     {
       "id": "itch-new-popular-web",
@@ -55,20 +55,20 @@
       "count": 361
     },
     {
+      "id": "trends-rising-7d-indie-game",
+      "count": 279
+    },
+    {
       "id": "trends-rising-30d-horror-game",
       "count": 278
     },
     {
-      "id": "trends-rising-7d-indie-game",
-      "count": 278
+      "id": "trends-rising-7d-itch-io",
+      "count": 156
     },
     {
       "id": "trends-rising-30d-indie-game",
       "count": 155
-    },
-    {
-      "id": "trends-rising-7d-itch-io",
-      "count": 153
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -119,12 +119,12 @@
       "count": 6
     },
     {
-      "id": "lagged-new",
+      "id": "poki-new",
       "count": 4
     },
     {
-      "id": "poki-new",
-      "count": 4
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -299,24 +299,6 @@
       ]
     },
     {
-      "name": "Apex RUSH",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "lagged-new"
-      ]
-    },
-    {
       "name": "A Thousand Cloys",
       "channel": "online",
       "fastClass": "pending",
@@ -437,25 +419,6 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
-      ]
-    },
-    {
-      "name": "Clean the Impossible",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -816,6 +779,25 @@
       ]
     },
     {
+      "name": "Clean the Impossible",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Rolling Start",
       "channel": "online",
       "fastClass": "pending",
@@ -1128,6 +1110,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Jensen Huang - I'll Be Back!",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
