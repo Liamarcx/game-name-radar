@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-29T04:38:34.956Z",
+  "generatedAt": "2026-12-29T13:04:45.975Z",
   "totalCandidates": 3000,
   "pendingSeo": 2084,
   "channelCounts": {
-    "pending": 857,
+    "pending": 856,
     "wiki": 6,
-    "online": 1221
+    "online": 1222
   },
   "fastClassCounts": {
-    "pending:pending": 857,
+    "pending:pending": 856,
     "wiki:pending": 6,
-    "online:pending": 1221
+    "online:pending": 1222
   },
   "strategicCounts": {
-    "pending:0": 855,
+    "pending:0": 854,
     "wiki:0": 5,
+    "online:1": 578,
     "online:3": 8,
-    "online:2": 634,
-    "online:1": 579,
+    "online:2": 636,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1175
+      "count": 1174
     },
     {
       "id": "itch-newest-web",
-      "count": 1155
+      "count": 1154
     },
     {
       "id": "itch-new-feed",
-      "count": 1105
+      "count": 1104
     },
     {
       "id": "trends-rising-7d",
@@ -40,11 +40,11 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 622
+      "count": 624
     },
     {
       "id": "itch-popular",
-      "count": 622
+      "count": 624
     },
     {
       "id": "trends-rising-30d",
@@ -112,7 +112,7 @@
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 8
     },
     {
       "id": "steam-top-wishlist",
@@ -128,7 +128,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
@@ -779,6 +779,25 @@
       ]
     },
     {
+      "name": "Cera",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Clean the Impossible",
       "channel": "online",
       "fastClass": "pending",
@@ -1110,25 +1129,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Jensen Huang - I'll Be Back!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
