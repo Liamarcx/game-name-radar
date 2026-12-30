@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-29T20:46:12.939Z",
+  "generatedAt": "2026-12-30T01:39:45.197Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2082,
+  "pendingSeo": 2081,
   "channelCounts": {
-    "pending": 855,
+    "pending": 858,
     "wiki": 6,
-    "online": 1221
+    "online": 1217
   },
   "fastClassCounts": {
-    "pending:pending": 855,
+    "pending:pending": 858,
     "wiki:pending": 6,
-    "online:pending": 1221
+    "online:pending": 1217
   },
   "strategicCounts": {
-    "pending:0": 853,
+    "pending:0": 856,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 635,
-    "online:1": 578,
+    "online:1": 574,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1174
+      "count": 1171
     },
     {
       "id": "itch-newest-web",
-      "count": 1154
+      "count": 1151
     },
     {
       "id": "itch-new-feed",
-      "count": 1104
+      "count": 1101
     },
     {
       "id": "trends-rising-7d",
-      "count": 764
+      "count": 766
     },
     {
       "id": "itch-new-popular-web",
@@ -56,7 +56,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 279
+      "count": 281
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -112,7 +112,7 @@
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -401,14 +401,14 @@
       ]
     },
     {
-      "name": "Trolley Problem Is Not Problem",
+      "name": "Snowed In",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 18,
+      "discoveryScore": 16,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 7,
       "sourceIds": [
@@ -422,14 +422,14 @@
       ]
     },
     {
-      "name": "Snowed In",
+      "name": "Trolley Problem Is Not Problem",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 16,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 9,
+      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 7,
       "sourceIds": [
