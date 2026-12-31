@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-31T18:12:52.309Z",
+  "generatedAt": "2026-12-31T23:31:47.580Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2081,
+  "pendingSeo": 2080,
   "channelCounts": {
-    "pending": 866,
+    "pending": 867,
     "wiki": 6,
-    "online": 1209
+    "online": 1207
   },
   "fastClassCounts": {
-    "pending:pending": 866,
+    "pending:pending": 867,
     "wiki:pending": 6,
-    "online:pending": 1209
+    "online:pending": 1207
   },
   "strategicCounts": {
-    "pending:0": 864,
+    "pending:0": 865,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 637,
-    "online:1": 564,
+    "online:2": 636,
+    "online:1": 563,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1162
+      "count": 1161
     },
     {
       "id": "itch-newest-web",
-      "count": 1142
+      "count": 1141
     },
     {
       "id": "itch-new-feed",
-      "count": 1092
+      "count": 1091
     },
     {
       "id": "trends-rising-7d",
-      "count": 774
+      "count": 775
     },
     {
       "id": "itch-new-popular-web",
@@ -48,11 +48,11 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 539
+      "count": 541
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 363
+      "count": 364
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -60,7 +60,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 280
+      "count": 282
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -112,19 +112,19 @@
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "lagged-new",
+      "id": "poki-new",
       "count": 4
     },
     {
-      "id": "poki-new",
-      "count": 4
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -799,25 +799,6 @@
       ]
     },
     {
-      "name": "Cera",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "Clean the Impossible",
       "channel": "online",
       "fastClass": "pending",
@@ -1130,6 +1111,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Kethra Idle",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
