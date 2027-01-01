@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2027-01-01T12:44:38.746Z",
+  "generatedAt": "2027-01-01T20:31:39.534Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2080,
+  "pendingSeo": 2079,
   "channelCounts": {
-    "pending": 873,
+    "pending": 875,
     "wiki": 6,
-    "online": 1201
+    "online": 1198
   },
   "fastClassCounts": {
-    "pending:pending": 873,
+    "pending:pending": 875,
     "wiki:pending": 6,
-    "online:pending": 1201
+    "online:pending": 1198
   },
   "strategicCounts": {
-    "pending:0": 871,
+    "pending:0": 873,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 637,
-    "online:1": 556,
+    "online:2": 636,
+    "online:1": 554,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1155
+      "count": 1152
     },
     {
       "id": "itch-newest-web",
-      "count": 1135
+      "count": 1132
     },
     {
       "id": "itch-new-feed",
-      "count": 1085
+      "count": 1082
     },
     {
       "id": "trends-rising-7d",
-      "count": 781
+      "count": 782
     },
     {
       "id": "itch-new-popular-web",
@@ -48,15 +48,15 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 542
+      "count": 544
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 369
+      "count": 370
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 283
+      "count": 285
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -112,7 +112,7 @@
     },
     {
       "id": "y8-new",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -296,24 +296,6 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Neon rush",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "y8-new"
       ]
     },
     {
@@ -1129,6 +1111,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Kethra Idle",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
