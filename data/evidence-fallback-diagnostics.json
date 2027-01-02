@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2027-01-01T20:31:39.534Z",
+  "generatedAt": "2027-01-02T01:40:33.532Z",
   "totalCandidates": 3000,
   "pendingSeo": 2079,
   "channelCounts": {
-    "pending": 875,
-    "wiki": 6,
-    "online": 1198
+    "online": 1195,
+    "pending": 878,
+    "wiki": 6
   },
   "fastClassCounts": {
-    "pending:pending": 875,
-    "wiki:pending": 6,
-    "online:pending": 1198
+    "online:pending": 1195,
+    "pending:pending": 878,
+    "wiki:pending": 6
   },
   "strategicCounts": {
-    "pending:0": 873,
+    "online:1": 550,
+    "pending:0": 876,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 636,
-    "online:1": 554,
+    "online:2": 637,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1152
+      "count": 1148
     },
     {
       "id": "itch-newest-web",
-      "count": 1132
+      "count": 1128
     },
     {
       "id": "itch-new-feed",
-      "count": 1082
+      "count": 1078
     },
     {
       "id": "trends-rising-7d",
-      "count": 782
+      "count": 786
     },
     {
       "id": "itch-new-popular-web",
-      "count": 624
+      "count": 626
     },
     {
       "id": "itch-popular",
-      "count": 624
+      "count": 626
     },
     {
       "id": "trends-rising-30d",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 370
+      "count": 372
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -64,7 +64,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 160
+      "count": 162
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -894,6 +894,25 @@
       ]
     },
     {
+      "name": "고조선 3D: 아사달에서 왕검성까지",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 23,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "SHELTER NO.7 - 地下シェルターサバイバル",
       "channel": "online",
       "fastClass": "pending",
@@ -1111,25 +1130,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Kethra Idle",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
